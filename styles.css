@@ -1,0 +1,39 @@
+body {
+    background-color: #f5f7fa;
+    font-family: system-ui, -apple-system, sans-serif;
+}
+
+.card {
+    max-width: 500px;
+    margin: auto;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.card input[type="text"],
+.card select {
+    width: 100%;
+    margin-bottom: 10px;
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+.card input:focus,
+.card select:focus {
+    outline: none;
+    border-color: #0dcaf0;
+    box-shadow: 0 0 0 2px rgba(13,202,240,0.2);
+}
+
+.card label {
+    font-weight: 500;
+}
+
+.card div {
+    margin-bottom: 10px;
+}
+
+.table {
+    background: white;
+}

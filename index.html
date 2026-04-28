@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+
+    <title>Gestión de Préstamos</title>
+</head>
+
+<body>
+
+    <div class="container mt-5">
+        <h1 class="text-center mb-4">Gestión de Préstamos</h1>
+
+        <div class="card p-3">
+            <div>
+                <label>Nombre del alumno</label>
+                <input type="text" id="nombreAlumno" placeholder="Tu nombre aqui">
+            </div>
+
+            <div>
+                <label>Material</label>
+                <select id="material">
+                    <option value="">Selecciona material</option>
+                    <option value="Cargador">Cargador</option>
+                    <option value="Ratón">Ratón</option>
+                    <option value="Portátil">Portátil</option>
+                    <option value="Otros">Otros</option>
+                </select>
+            </div>
+
+            <div>
+                <label>Turno</label>
+                <div>
+                    <input type="radio" name="turno" value="Mañana"> Mañana
+                    <input type="radio" name="turno" value="Tarde"> Tarde
+                </div>
+            </div>
+
+            <div>
+                <label>
+                    <input type="checkbox" id="devuelto"> Devuelto
+                </label>
+            </div>
+
+            <button id="botonGuardar" class="btn btn-info mt-2">
+                Añadir préstamo
+            </button>
+        </div>
+
+        <div class="table-responsive mt-4">
+            <table class="table table-striped table-bordered align-middle">
+                <thead class="table-dark">
+                    <tr>
+                        <th>Alumno</th>
+                        <th>Material</th>
+                        <th>Turno</th>
+                        <th>Devuelto</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+                <tbody id="cuerpoTabla"></tbody>
+            </table>
+
+            <p id="mensajeVacio" class="text-center mt-3"></p>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
